@@ -1,0 +1,8 @@
+<?php
+include "../config/koneksi.php";
+
+$id = $_GET['id'];
+mysqli_query($koneksi, "DELETE FROM kritik_saran WHERE id='$id'");
+
+header("Location: saran.php");
+exit;
